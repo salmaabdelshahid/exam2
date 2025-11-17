@@ -1,0 +1,85 @@
+
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    
+  </head>
+  <body>
+    <div class="fixed flex z-50 overflow-hidden">
+      <main id="mainSideBar" class=" overflow-hidden text-white w-0 h-screen  transition-all duration-500">
+        <div id="mainContent" class="h-full flex flex-col justify-between items-start opacity-0 transition-opacity duration-500">
+          <div class="mt-5">
+            <ul class="mx-6 my-3 relative">
+          <li class="my-4 search  ml-60 duration-200 w-fit delay-100"><button id="search">Search</button></li>
+          <li class="my-4 categories  ml-60 duration-200 w-fit delay-200"><button id="categories">Categories</button></li>
+          <li class="my-4 area  ml-60 duration-200 w-fit delay-300"><button id="area">Area</button></li>
+          <li class="my-4 ingredients  ml-60 duration-200 w-fit delay-400"><button id="ingredients">Ingredients</button></li>
+          <li class="my-4 contact  ml-60 duration-200 w-fit delay-500"><button id="contact">Contact Us</button></li>
+          
+        </ul>
+          </div>
+        <div class="ms-6 my-10 ">
+          <i class="fa-brands fa-facebook "></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-solid fa-globe"></i>
+          <p class="mt-1">Copyright Â© 2019 All Rights Reserved.</p>
+        </div>
+        </div>
+      </main>
+
+      <aside class="navbar bg-white w-16 h-screen px-2 py-6 flex flex-col justify-between items-center transition-all duration-500">
+      <img src="./images/logo.png" alt="">
+      <button id="toggleBtn">
+        <div id="open"><i class="fa-solid fa-bars text-3xl "></i></div>
+        <div id="close" class="hidden"><i class="fa-solid fa-xmark text-3xl"></i></div>
+      </button>
+      <div class="flex flex-col gap-1">
+        <i class="fa-solid fa-globe" style="color: #000000;"></i>
+        <i class="fa-solid fa-share-nodes" style="color: #000000;"></i>
+      </div>
+    </aside>
+    </div>
+
+
+      <div class="container  mx-auto   md:w-3/4 p-12">
+
+      
+      
+      
+        <span class="loader absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></span>
+      
+
+        
+
+        
+
+
+      </div>
+      <div class="container result  mx-auto  md:w-3/4 p-12">
+        <div class="grid 2xl:grid-cols-4 lg:grid-cols-3 sm:grid-cols-2 gap-6 grid-cols-1">
+                    <span class="loader absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></span>
+
+        </div>
+      </div>
+
+      <script src="./js/main.js"></script>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
